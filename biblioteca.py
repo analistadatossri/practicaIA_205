@@ -29,3 +29,7 @@ class Biblioteca:
     def agregar_usuario(self,usuario):
         self.usuarios.append(usuario)
         print("Usuario agregado exitosamente")            
+
+    def funcionPrueba():
+        print("Funcion de prueba de modificacion")
+        
